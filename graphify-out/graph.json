@@ -1,0 +1,220 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "postcss.config.mjs",
+      "source_location": "L1",
+      "id": "postcss_config_mjs",
+      "community": 3,
+      "norm_label": "postcss.config.mjs"
+    },
+    {
+      "label": "eslint.config.mjs",
+      "file_type": "code",
+      "source_file": "eslint.config.mjs",
+      "source_location": "L1",
+      "id": "eslint_config_mjs",
+      "community": 4,
+      "norm_label": "eslint.config.mjs"
+    },
+    {
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "next.config.ts",
+      "source_location": "L1",
+      "id": "next_config_ts",
+      "community": 5,
+      "norm_label": "next.config.ts"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1",
+      "id": "src_app_layout_tsx",
+      "community": 1,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L20",
+      "id": "layout_rootlayout",
+      "community": 1,
+      "norm_label": "rootlayout()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_page_tsx",
+      "community": 2,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L9",
+      "id": "page_home",
+      "community": 2,
+      "norm_label": "home()"
+    },
+    {
+      "label": "crypto.ts",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L1",
+      "id": "src_utils_crypto_ts",
+      "community": 0,
+      "norm_label": "crypto.ts"
+    },
+    {
+      "label": "encrypt()",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L5",
+      "id": "crypto_encrypt",
+      "community": 0,
+      "norm_label": "encrypt()"
+    },
+    {
+      "label": "decrypt()",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L10",
+      "id": "crypto_decrypt",
+      "community": 0,
+      "norm_label": "decrypt()"
+    },
+    {
+      "label": "isValidBase64()",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L25",
+      "id": "crypto_isvalidbase64",
+      "community": 0,
+      "norm_label": "isvalidbase64()"
+    },
+    {
+      "label": "hasSpaces()",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L33",
+      "id": "crypto_hasspaces",
+      "community": 0,
+      "norm_label": "hasspaces()"
+    },
+    {
+      "label": "hasPlusSigns()",
+      "file_type": "code",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L37",
+      "id": "crypto_hasplussigns",
+      "community": 0,
+      "norm_label": "hasplussigns()"
+    },
+    {
+      "label": "constants.ts",
+      "file_type": "code",
+      "source_file": "src/utils/constants.ts",
+      "source_location": "L1",
+      "id": "src_utils_constants_ts",
+      "community": 6,
+      "norm_label": "constants.ts"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "src_app_layout_tsx",
+      "_tgt": "layout_rootlayout",
+      "source": "src_app_layout_tsx",
+      "target": "layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_app_page_tsx",
+      "_tgt": "page_home",
+      "source": "src_app_page_tsx",
+      "target": "page_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_utils_crypto_ts",
+      "_tgt": "crypto_encrypt",
+      "source": "src_utils_crypto_ts",
+      "target": "crypto_encrypt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "src_utils_crypto_ts",
+      "_tgt": "crypto_decrypt",
+      "source": "src_utils_crypto_ts",
+      "target": "crypto_decrypt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_src": "src_utils_crypto_ts",
+      "_tgt": "crypto_isvalidbase64",
+      "source": "src_utils_crypto_ts",
+      "target": "crypto_isvalidbase64",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "src_utils_crypto_ts",
+      "_tgt": "crypto_hasspaces",
+      "source": "src_utils_crypto_ts",
+      "target": "crypto_hasspaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/crypto.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_src": "src_utils_crypto_ts",
+      "_tgt": "crypto_hasplussigns",
+      "source": "src_utils_crypto_ts",
+      "target": "crypto_hasplussigns",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
